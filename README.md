@@ -47,6 +47,8 @@ For each bond, create a security (HUF, or EUR for EMÁP) and open **Historical Q
 
 Keep the holding in units of 1 HUF (or 1 EUR) nominal = 1 share, since `price` is the gross price per 1 unit of face value.
 
+If you instead count a bond in units of its face value (for example MÁK `2027/B`, 10 000 HUF per piece), set **Factor** to that face value (`10000`), so the quote becomes the price per piece.
+
 ## Running locally
 
 ```bash
