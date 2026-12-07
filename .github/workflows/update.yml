@@ -1,0 +1,55 @@
+name: Update quotes
+
+on:
+  schedule:
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "Seed history from havasd/pp-data before updating"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-quotes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: pytest -q
+
+      - name: Backfill history
+        if: ${{ inputs.backfill }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/backfill.py
+
+      - name: Update quotes
+        run: python scripts/update_quotes.py
+
+      - name: Commit and push changes
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes in data/"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: update quotes $(date -u +%F)"
+          git push
