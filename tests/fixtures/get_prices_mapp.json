@@ -1,0 +1,24 @@
+[
+  {
+    "askPrice": "",
+    "green": false,
+    "coupon": "6,00 %",
+    "accruedInterest": "5,9178",
+    "settleDate": "2026.12.08",
+    "askEhmYield": "",
+    "bidYield": "111,40",
+    "bidPrice": "99,0000",
+    "maturityInDays": "5 nap",
+    "securityType": "MÁP Plusz",
+    "maturityDate": "2026.12.13",
+    "name": "N2026/50",
+    "bidEhmYield": "",
+    "askYield": "",
+    "currency": "HUF",
+    "issueDate": "2021.12.13",
+    "longName": "N261213",
+    "rawName": "N2026/50",
+    "coupon_val": 6,
+    "maturityInDays_val": 5
+  }
+]
