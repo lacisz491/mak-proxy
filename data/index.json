@@ -1,10 +1,325 @@
 [
   {
+    "series": "2022_A",
+    "date": "2022-06-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_A.json"
+  },
+  {
+    "series": "2022_B",
+    "date": "2022-10-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_B.json"
+  },
+  {
+    "series": "2022_C",
+    "date": "2022-08-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_C.json"
+  },
+  {
+    "series": "2022_I",
+    "date": "2022-07-29",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_I.json"
+  },
+  {
+    "series": "2022_J",
+    "date": "2022-11-22",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_J.json"
+  },
+  {
+    "series": "2022_K",
+    "date": "2022-03-30",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_K.json"
+  },
+  {
+    "series": "2022_L",
+    "date": "2022-09-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_L.json"
+  },
+  {
+    "series": "2022_N",
+    "date": "2022-09-20",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_N.json"
+  },
+  {
+    "series": "2022_O",
+    "date": "2022-04-27",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_O.json"
+  },
+  {
+    "series": "2022_P",
+    "date": "2022-04-27",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_P.json"
+  },
+  {
+    "series": "2022_X",
+    "date": "2022-12-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2022_X.json"
+  },
+  {
+    "series": "2023_A",
+    "date": "2023-11-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2023_A.json"
+  },
+  {
+    "series": "2023_B",
+    "date": "2023-07-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2023_B.json"
+  },
+  {
+    "series": "2023_C",
+    "date": "2023-08-23",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2023_C.json"
+  },
+  {
+    "series": "2023_I",
+    "date": "2023-03-22",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2023_I.json"
+  },
+  {
+    "series": "2023_J",
+    "date": "2023-09-28",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2023_J.json"
+  },
+  {
+    "series": "2023_K",
+    "date": "2023-02-15",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2023_K.json"
+  },
+  {
+    "series": "2023_L",
+    "date": "2023-05-31",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2023_L.json"
+  },
+  {
+    "series": "2023_X",
+    "date": "2023-09-20",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2023_X.json"
+  },
+  {
+    "series": "2024_B",
+    "date": "2024-06-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2024_B.json"
+  },
+  {
+    "series": "2024_C",
+    "date": "2024-10-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2024_C.json"
+  },
+  {
+    "series": "2024_I",
+    "date": "2024-02-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2024_I.json"
+  },
+  {
+    "series": "2024_J",
+    "date": "2024-09-25",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2024_J.json"
+  },
+  {
+    "series": "2024_K",
+    "date": "2024-12-17",
+    "price": 1.14125,
+    "pct": 114.125,
+    "path": "data/2024_K.json"
+  },
+  {
+    "series": "2024_N",
+    "date": "2024-08-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2024_N.json"
+  },
+  {
+    "series": "2024_O",
+    "date": "2024-04-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2024_O.json"
+  },
+  {
+    "series": "2024_P",
+    "date": "2024-04-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/2024_P.json"
+  },
+  {
+    "series": "2024_X",
+    "date": "2024-11-15",
+    "price": 1.005808,
+    "pct": 100.5808,
+    "path": "data/2024_X.json"
+  },
+  {
+    "series": "2025_B",
+    "date": "2025-06-19",
+    "price": 1.054016,
+    "pct": 105.4016,
+    "path": "data/2025_B.json"
+  },
+  {
+    "series": "2025_C",
+    "date": "2025-11-21",
+    "price": 1.009051,
+    "pct": 100.9051,
+    "path": "data/2025_C.json"
+  },
+  {
+    "series": "2025_I",
+    "date": "2025-02-17",
+    "price": 1.178443,
+    "pct": 117.8443,
+    "path": "data/2025_I.json"
+  },
+  {
+    "series": "2025_J",
+    "date": "2025-05-16",
+    "price": 1.177397,
+    "pct": 117.7397,
+    "path": "data/2025_J.json"
+  },
+  {
+    "series": "2025_K",
+    "date": "2025-03-24",
+    "price": 1.171992,
+    "pct": 117.1992,
+    "path": "data/2025_K.json"
+  },
+  {
+    "series": "2025_N",
+    "date": "2025-09-24",
+    "price": 1.007248,
+    "pct": 100.7248,
+    "path": "data/2025_N.json"
+  },
+  {
+    "series": "2025_X",
+    "date": "2025-08-15",
+    "price": 1.006195,
+    "pct": 100.6195,
+    "path": "data/2025_X.json"
+  },
+  {
+    "series": "2025_Y",
+    "date": "2025-12-12",
+    "price": 1.002645,
+    "pct": 100.2645,
+    "path": "data/2025_Y.json"
+  },
+  {
     "series": "2026_D",
     "date": "2026-12-07",
     "price": 1.025224,
     "pct": 102.5224,
     "path": "data/2026_D.json"
+  },
+  {
+    "series": "2026_E",
+    "date": "2026-04-17",
+    "price": 1.014054,
+    "pct": 101.4054,
+    "path": "data/2026_E.json"
+  },
+  {
+    "series": "2026_F",
+    "date": "2026-08-19",
+    "price": 1.013839,
+    "pct": 101.3839,
+    "path": "data/2026_F.json"
+  },
+  {
+    "series": "2026_H",
+    "date": "2026-10-16",
+    "price": 1.094107,
+    "pct": 109.4107,
+    "path": "data/2026_H.json"
+  },
+  {
+    "series": "2026_I",
+    "date": "2026-07-15",
+    "price": 1.038822,
+    "pct": 103.8822,
+    "path": "data/2026_I.json"
+  },
+  {
+    "series": "2026_J",
+    "date": "2026-02-17",
+    "price": 1.034134,
+    "pct": 103.4134,
+    "path": "data/2026_J.json"
+  },
+  {
+    "series": "2026_N",
+    "date": "2026-09-17",
+    "price": 1.0792,
+    "pct": 107.92,
+    "path": "data/2026_N.json"
+  },
+  {
+    "series": "2026_O",
+    "date": "2026-10-16",
+    "price": 1.005418,
+    "pct": 100.5418,
+    "path": "data/2026_O.json"
+  },
+  {
+    "series": "2026_U",
+    "date": "2026-09-18",
+    "price": 0.995819,
+    "pct": 99.5819,
+    "path": "data/2026_U.json"
+  },
+  {
+    "series": "2026_X",
+    "date": "2026-11-24",
+    "price": 1.005001,
+    "pct": 100.5001,
+    "path": "data/2026_X.json"
   },
   {
     "series": "2027_A",
@@ -714,6 +1029,1049 @@
     "path": "data/2051_G.json"
   },
   {
+    "series": "D220112",
+    "date": "2022-01-12",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220112.json"
+  },
+  {
+    "series": "D220119",
+    "date": "2022-01-19",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220119.json"
+  },
+  {
+    "series": "D220126",
+    "date": "2022-01-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220126.json"
+  },
+  {
+    "series": "D220202",
+    "date": "2022-02-02",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220202.json"
+  },
+  {
+    "series": "D220209",
+    "date": "2022-02-09",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220209.json"
+  },
+  {
+    "series": "D220216",
+    "date": "2022-02-16",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220216.json"
+  },
+  {
+    "series": "D220223",
+    "date": "2022-02-23",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220223.json"
+  },
+  {
+    "series": "D220302",
+    "date": "2022-03-02",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220302.json"
+  },
+  {
+    "series": "D220309",
+    "date": "2022-03-09",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220309.json"
+  },
+  {
+    "series": "D220316",
+    "date": "2022-03-16",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220316.json"
+  },
+  {
+    "series": "D220323",
+    "date": "2022-03-23",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220323.json"
+  },
+  {
+    "series": "D220330",
+    "date": "2022-03-30",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220330.json"
+  },
+  {
+    "series": "D220406",
+    "date": "2022-04-06",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220406.json"
+  },
+  {
+    "series": "D220413",
+    "date": "2022-04-13",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220413.json"
+  },
+  {
+    "series": "D220420",
+    "date": "2022-04-20",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220420.json"
+  },
+  {
+    "series": "D220427",
+    "date": "2022-04-27",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220427.json"
+  },
+  {
+    "series": "D220504",
+    "date": "2022-05-04",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220504.json"
+  },
+  {
+    "series": "D220511",
+    "date": "2022-05-11",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220511.json"
+  },
+  {
+    "series": "D220518",
+    "date": "2022-05-18",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220518.json"
+  },
+  {
+    "series": "D220525",
+    "date": "2022-05-25",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220525.json"
+  },
+  {
+    "series": "D220601",
+    "date": "2022-06-01",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220601.json"
+  },
+  {
+    "series": "D220608",
+    "date": "2022-06-08",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220608.json"
+  },
+  {
+    "series": "D220615",
+    "date": "2022-06-15",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220615.json"
+  },
+  {
+    "series": "D220622",
+    "date": "2022-06-22",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220622.json"
+  },
+  {
+    "series": "D220629",
+    "date": "2022-06-29",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220629.json"
+  },
+  {
+    "series": "D220706",
+    "date": "2022-07-06",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220706.json"
+  },
+  {
+    "series": "D220713",
+    "date": "2022-07-13",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220713.json"
+  },
+  {
+    "series": "D220720",
+    "date": "2022-07-20",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220720.json"
+  },
+  {
+    "series": "D220727",
+    "date": "2022-07-27",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220727.json"
+  },
+  {
+    "series": "D220803",
+    "date": "2022-08-03",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220803.json"
+  },
+  {
+    "series": "D220810",
+    "date": "2022-08-10",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220810.json"
+  },
+  {
+    "series": "D220817",
+    "date": "2022-08-17",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220817.json"
+  },
+  {
+    "series": "D220824",
+    "date": "2022-08-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220824.json"
+  },
+  {
+    "series": "D220831",
+    "date": "2022-08-31",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220831.json"
+  },
+  {
+    "series": "D220907",
+    "date": "2022-09-07",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220907.json"
+  },
+  {
+    "series": "D220914",
+    "date": "2022-09-14",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220914.json"
+  },
+  {
+    "series": "D220921",
+    "date": "2022-09-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220921.json"
+  },
+  {
+    "series": "D220928",
+    "date": "2022-09-28",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D220928.json"
+  },
+  {
+    "series": "D221005",
+    "date": "2022-10-05",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221005.json"
+  },
+  {
+    "series": "D221012",
+    "date": "2022-10-12",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221012.json"
+  },
+  {
+    "series": "D221019",
+    "date": "2022-10-19",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221019.json"
+  },
+  {
+    "series": "D221026",
+    "date": "2022-10-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221026.json"
+  },
+  {
+    "series": "D221102",
+    "date": "2022-11-02",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221102.json"
+  },
+  {
+    "series": "D221109",
+    "date": "2022-11-09",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221109.json"
+  },
+  {
+    "series": "D221116",
+    "date": "2022-11-16",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221116.json"
+  },
+  {
+    "series": "D221123",
+    "date": "2022-11-23",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221123.json"
+  },
+  {
+    "series": "D221130",
+    "date": "2022-11-30",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221130.json"
+  },
+  {
+    "series": "D221207",
+    "date": "2022-12-07",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221207.json"
+  },
+  {
+    "series": "D221214",
+    "date": "2022-12-14",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221214.json"
+  },
+  {
+    "series": "D221221",
+    "date": "2022-12-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221221.json"
+  },
+  {
+    "series": "D221228",
+    "date": "2022-12-28",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D221228.json"
+  },
+  {
+    "series": "D230104",
+    "date": "2023-01-04",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230104.json"
+  },
+  {
+    "series": "D230111",
+    "date": "2023-01-11",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230111.json"
+  },
+  {
+    "series": "D230118",
+    "date": "2023-01-18",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230118.json"
+  },
+  {
+    "series": "D230125",
+    "date": "2023-01-25",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230125.json"
+  },
+  {
+    "series": "D230201",
+    "date": "2023-02-01",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230201.json"
+  },
+  {
+    "series": "D230208",
+    "date": "2023-02-08",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230208.json"
+  },
+  {
+    "series": "D230215",
+    "date": "2023-02-15",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230215.json"
+  },
+  {
+    "series": "D230222",
+    "date": "2023-02-22",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230222.json"
+  },
+  {
+    "series": "D230301",
+    "date": "2023-03-01",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230301.json"
+  },
+  {
+    "series": "D230308",
+    "date": "2023-03-08",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230308.json"
+  },
+  {
+    "series": "D230316",
+    "date": "2023-03-16",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230316.json"
+  },
+  {
+    "series": "D230322",
+    "date": "2023-03-22",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230322.json"
+  },
+  {
+    "series": "D230329",
+    "date": "2023-03-29",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230329.json"
+  },
+  {
+    "series": "D230405",
+    "date": "2023-04-05",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230405.json"
+  },
+  {
+    "series": "D230412",
+    "date": "2023-04-12",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230412.json"
+  },
+  {
+    "series": "D230419",
+    "date": "2023-04-19",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230419.json"
+  },
+  {
+    "series": "D230426",
+    "date": "2023-04-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230426.json"
+  },
+  {
+    "series": "D230503",
+    "date": "2023-05-03",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230503.json"
+  },
+  {
+    "series": "D230510",
+    "date": "2023-05-10",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230510.json"
+  },
+  {
+    "series": "D230517",
+    "date": "2023-05-17",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230517.json"
+  },
+  {
+    "series": "D230524",
+    "date": "2023-05-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230524.json"
+  },
+  {
+    "series": "D230531",
+    "date": "2023-05-31",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230531.json"
+  },
+  {
+    "series": "D230607",
+    "date": "2023-06-07",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230607.json"
+  },
+  {
+    "series": "D230614",
+    "date": "2023-06-14",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230614.json"
+  },
+  {
+    "series": "D230621",
+    "date": "2023-06-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230621.json"
+  },
+  {
+    "series": "D230628",
+    "date": "2023-06-28",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230628.json"
+  },
+  {
+    "series": "D230705",
+    "date": "2023-07-05",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230705.json"
+  },
+  {
+    "series": "D230712",
+    "date": "2023-07-12",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230712.json"
+  },
+  {
+    "series": "D230719",
+    "date": "2023-07-19",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230719.json"
+  },
+  {
+    "series": "D230726",
+    "date": "2023-07-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230726.json"
+  },
+  {
+    "series": "D230802",
+    "date": "2023-08-02",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230802.json"
+  },
+  {
+    "series": "D230809",
+    "date": "2023-08-09",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230809.json"
+  },
+  {
+    "series": "D230816",
+    "date": "2023-08-16",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230816.json"
+  },
+  {
+    "series": "D230823",
+    "date": "2023-08-23",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230823.json"
+  },
+  {
+    "series": "D230830",
+    "date": "2023-08-30",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230830.json"
+  },
+  {
+    "series": "D230906",
+    "date": "2023-09-06",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230906.json"
+  },
+  {
+    "series": "D230913",
+    "date": "2023-09-13",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230913.json"
+  },
+  {
+    "series": "D230920",
+    "date": "2023-09-20",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230920.json"
+  },
+  {
+    "series": "D230927",
+    "date": "2023-09-27",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D230927.json"
+  },
+  {
+    "series": "D231004",
+    "date": "2023-10-04",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231004.json"
+  },
+  {
+    "series": "D231011",
+    "date": "2023-10-11",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231011.json"
+  },
+  {
+    "series": "D231018",
+    "date": "2023-10-18",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231018.json"
+  },
+  {
+    "series": "D231025",
+    "date": "2023-10-25",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231025.json"
+  },
+  {
+    "series": "D231031",
+    "date": "2023-10-31",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231031.json"
+  },
+  {
+    "series": "D231108",
+    "date": "2023-11-08",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231108.json"
+  },
+  {
+    "series": "D231115",
+    "date": "2023-11-15",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231115.json"
+  },
+  {
+    "series": "D231122",
+    "date": "2023-11-22",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231122.json"
+  },
+  {
+    "series": "D231129",
+    "date": "2023-11-29",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231129.json"
+  },
+  {
+    "series": "D231206",
+    "date": "2023-12-06",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231206.json"
+  },
+  {
+    "series": "D231213",
+    "date": "2023-12-13",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231213.json"
+  },
+  {
+    "series": "D231220",
+    "date": "2023-12-20",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231220.json"
+  },
+  {
+    "series": "D231227",
+    "date": "2023-12-27",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D231227.json"
+  },
+  {
+    "series": "D240103",
+    "date": "2024-01-03",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240103.json"
+  },
+  {
+    "series": "D240110",
+    "date": "2024-01-10",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240110.json"
+  },
+  {
+    "series": "D240117",
+    "date": "2024-01-17",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240117.json"
+  },
+  {
+    "series": "D240124",
+    "date": "2024-01-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240124.json"
+  },
+  {
+    "series": "D240131",
+    "date": "2024-01-31",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240131.json"
+  },
+  {
+    "series": "D240207",
+    "date": "2024-02-07",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240207.json"
+  },
+  {
+    "series": "D240214",
+    "date": "2024-02-14",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240214.json"
+  },
+  {
+    "series": "D240221",
+    "date": "2024-02-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240221.json"
+  },
+  {
+    "series": "D240228",
+    "date": "2024-02-28",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240228.json"
+  },
+  {
+    "series": "D240306",
+    "date": "2024-03-06",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240306.json"
+  },
+  {
+    "series": "D240313",
+    "date": "2024-03-13",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240313.json"
+  },
+  {
+    "series": "D240320",
+    "date": "2024-03-20",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240320.json"
+  },
+  {
+    "series": "D240327",
+    "date": "2024-03-27",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240327.json"
+  },
+  {
+    "series": "D240403",
+    "date": "2024-04-03",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240403.json"
+  },
+  {
+    "series": "D240430",
+    "date": "2024-04-30",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240430.json"
+  },
+  {
+    "series": "D240529",
+    "date": "2024-05-29",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240529.json"
+  },
+  {
+    "series": "D240626",
+    "date": "2024-06-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240626.json"
+  },
+  {
+    "series": "D240724",
+    "date": "2024-07-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240724.json"
+  },
+  {
+    "series": "D240821",
+    "date": "2024-08-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240821.json"
+  },
+  {
+    "series": "D240918",
+    "date": "2024-09-18",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D240918.json"
+  },
+  {
+    "series": "D241030",
+    "date": "2024-10-30",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/D241030.json"
+  },
+  {
+    "series": "D241127",
+    "date": "2024-11-22",
+    "price": 0.999084,
+    "pct": 99.9084,
+    "path": "data/D241127.json"
+  },
+  {
+    "series": "D241223",
+    "date": "2024-12-18",
+    "price": 0.999105,
+    "pct": 99.9105,
+    "path": "data/D241223.json"
+  },
+  {
+    "series": "D250122",
+    "date": "2025-01-17",
+    "price": 0.999094,
+    "pct": 99.9094,
+    "path": "data/D250122.json"
+  },
+  {
+    "series": "D250219",
+    "date": "2025-02-14",
+    "price": 0.999043,
+    "pct": 99.9043,
+    "path": "data/D250219.json"
+  },
+  {
+    "series": "D250319",
+    "date": "2025-03-14",
+    "price": 0.999016,
+    "pct": 99.9016,
+    "path": "data/D250319.json"
+  },
+  {
+    "series": "D250430",
+    "date": "2025-04-25",
+    "price": 0.999008,
+    "pct": 99.9008,
+    "path": "data/D250430.json"
+  },
+  {
+    "series": "D250528",
+    "date": "2025-05-23",
+    "price": 0.999002,
+    "pct": 99.9002,
+    "path": "data/D250528.json"
+  },
+  {
+    "series": "D250625",
+    "date": "2025-06-20",
+    "price": 0.999023,
+    "pct": 99.9023,
+    "path": "data/D250625.json"
+  },
+  {
+    "series": "D250723",
+    "date": "2025-07-18",
+    "price": 0.999022,
+    "pct": 99.9022,
+    "path": "data/D250723.json"
+  },
+  {
+    "series": "D250821",
+    "date": "2025-08-15",
+    "price": 0.998826,
+    "pct": 99.8826,
+    "path": "data/D250821.json"
+  },
+  {
+    "series": "D250917",
+    "date": "2025-09-12",
+    "price": 0.999036,
+    "pct": 99.9036,
+    "path": "data/D250917.json"
+  },
+  {
+    "series": "D251029",
+    "date": "2025-10-22",
+    "price": 0.998635,
+    "pct": 99.8635,
+    "path": "data/D251029.json"
+  },
+  {
+    "series": "D251126",
+    "date": "2025-11-21",
+    "price": 0.999015,
+    "pct": 99.9015,
+    "path": "data/D251126.json"
+  },
+  {
+    "series": "D251223",
+    "date": "2025-12-18",
+    "price": 0.999022,
+    "pct": 99.9022,
+    "path": "data/D251223.json"
+  },
+  {
+    "series": "D260121",
+    "date": "2026-01-16",
+    "price": 0.999027,
+    "pct": 99.9027,
+    "path": "data/D260121.json"
+  },
+  {
+    "series": "D260218",
+    "date": "2026-02-13",
+    "price": 0.999026,
+    "pct": 99.9026,
+    "path": "data/D260218.json"
+  },
+  {
+    "series": "D260318",
+    "date": "2026-03-13",
+    "price": 0.999018,
+    "pct": 99.9018,
+    "path": "data/D260318.json"
+  },
+  {
+    "series": "D260429",
+    "date": "2026-04-24",
+    "price": 0.99905,
+    "pct": 99.905,
+    "path": "data/D260429.json"
+  },
+  {
+    "series": "D260527",
+    "date": "2026-05-21",
+    "price": 0.998903,
+    "pct": 99.8903,
+    "path": "data/D260527.json"
+  },
+  {
+    "series": "D260624",
+    "date": "2026-06-19",
+    "price": 0.999119,
+    "pct": 99.9119,
+    "path": "data/D260624.json"
+  },
+  {
+    "series": "D260722",
+    "date": "2026-07-17",
+    "price": 0.999133,
+    "pct": 99.9133,
+    "path": "data/D260722.json"
+  },
+  {
+    "series": "D260819",
+    "date": "2026-08-13",
+    "price": 0.998959,
+    "pct": 99.8959,
+    "path": "data/D260819.json"
+  },
+  {
+    "series": "D260930",
+    "date": "2026-09-23",
+    "price": 0.998808,
+    "pct": 99.8808,
+    "path": "data/D260930.json"
+  },
+  {
+    "series": "D261028",
+    "date": "2026-10-22",
+    "price": 0.998984,
+    "pct": 99.8984,
+    "path": "data/D261028.json"
+  },
+  {
+    "series": "D261125",
+    "date": "2026-11-20",
+    "price": 0.99916,
+    "pct": 99.916,
+    "path": "data/D261125.json"
+  },
+  {
     "series": "D261223",
     "date": "2026-12-07",
     "price": 0.997527,
@@ -768,6 +2126,916 @@
     "price": 0.953055,
     "pct": 95.3055,
     "path": "data/D271027.json"
+  },
+  {
+    "series": "N2024_01",
+    "date": "2024-06-11",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_01.json"
+  },
+  {
+    "series": "N2024_02",
+    "date": "2024-06-17",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_02.json"
+  },
+  {
+    "series": "N2024_03",
+    "date": "2024-06-24",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_03.json"
+  },
+  {
+    "series": "N2024_04",
+    "date": "2024-07-01",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_04.json"
+  },
+  {
+    "series": "N2024_05",
+    "date": "2024-07-08",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_05.json"
+  },
+  {
+    "series": "N2024_06",
+    "date": "2024-07-15",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_06.json"
+  },
+  {
+    "series": "N2024_07",
+    "date": "2024-07-22",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_07.json"
+  },
+  {
+    "series": "N2024_08",
+    "date": "2024-07-29",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_08.json"
+  },
+  {
+    "series": "N2024_09",
+    "date": "2024-08-05",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_09.json"
+  },
+  {
+    "series": "N2024_10",
+    "date": "2024-08-12",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_10.json"
+  },
+  {
+    "series": "N2024_11",
+    "date": "2024-08-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_11.json"
+  },
+  {
+    "series": "N2024_12",
+    "date": "2024-08-26",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_12.json"
+  },
+  {
+    "series": "N2024_13",
+    "date": "2024-09-02",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_13.json"
+  },
+  {
+    "series": "N2024_14",
+    "date": "2024-09-09",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_14.json"
+  },
+  {
+    "series": "N2024_15",
+    "date": "2024-09-16",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_15.json"
+  },
+  {
+    "series": "N2024_16",
+    "date": "2024-09-23",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_16.json"
+  },
+  {
+    "series": "N2024_17",
+    "date": "2024-09-30",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_17.json"
+  },
+  {
+    "series": "N2024_18",
+    "date": "2024-10-07",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_18.json"
+  },
+  {
+    "series": "N2024_19",
+    "date": "2024-10-14",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_19.json"
+  },
+  {
+    "series": "N2024_20",
+    "date": "2024-10-21",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_20.json"
+  },
+  {
+    "series": "N2024_21",
+    "date": "2024-10-28",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_21.json"
+  },
+  {
+    "series": "N2024_22",
+    "date": "2024-11-04",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_22.json"
+  },
+  {
+    "series": "N2024_23",
+    "date": "2024-11-11",
+    "price": 1.0,
+    "pct": 100.0,
+    "path": "data/N2024_23.json"
+  },
+  {
+    "series": "N2024_24",
+    "date": "2024-11-13",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2024_24.json"
+  },
+  {
+    "series": "N2024_25",
+    "date": "2024-11-20",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2024_25.json"
+  },
+  {
+    "series": "N2024_26",
+    "date": "2024-11-27",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2024_26.json"
+  },
+  {
+    "series": "N2024_27",
+    "date": "2024-12-05",
+    "price": 1.054344,
+    "pct": 105.4344,
+    "path": "data/N2024_27.json"
+  },
+  {
+    "series": "N2024_28",
+    "date": "2024-12-12",
+    "price": 1.054344,
+    "pct": 105.4344,
+    "path": "data/N2024_28.json"
+  },
+  {
+    "series": "N2024_29",
+    "date": "2024-12-18",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2024_29.json"
+  },
+  {
+    "series": "N2025_01",
+    "date": "2024-12-31",
+    "price": 1.054016,
+    "pct": 105.4016,
+    "path": "data/N2025_01.json"
+  },
+  {
+    "series": "N2025_02",
+    "date": "2025-01-08",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2025_02.json"
+  },
+  {
+    "series": "N2025_03",
+    "date": "2025-01-15",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2025_03.json"
+  },
+  {
+    "series": "N2025_04",
+    "date": "2025-01-22",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2025_04.json"
+  },
+  {
+    "series": "N2025_05",
+    "date": "2025-01-29",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2025_05.json"
+  },
+  {
+    "series": "N2025_06",
+    "date": "2025-02-05",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2025_06.json"
+  },
+  {
+    "series": "N2025_07",
+    "date": "2025-02-12",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2025_07.json"
+  },
+  {
+    "series": "N2025_08",
+    "date": "2025-02-19",
+    "price": 1.05418,
+    "pct": 105.418,
+    "path": "data/N2025_08.json"
+  },
+  {
+    "series": "N2025_09",
+    "date": "2025-02-26",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_09.json"
+  },
+  {
+    "series": "N2025_10",
+    "date": "2025-03-05",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_10.json"
+  },
+  {
+    "series": "N2025_11",
+    "date": "2025-03-12",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_11.json"
+  },
+  {
+    "series": "N2025_12",
+    "date": "2025-03-19",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_12.json"
+  },
+  {
+    "series": "N2025_13",
+    "date": "2025-03-26",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_13.json"
+  },
+  {
+    "series": "N2025_14",
+    "date": "2025-04-02",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_14.json"
+  },
+  {
+    "series": "N2025_15",
+    "date": "2025-04-09",
+    "price": 1.054178,
+    "pct": 105.4178,
+    "path": "data/N2025_15.json"
+  },
+  {
+    "series": "N2025_16",
+    "date": "2025-04-15",
+    "price": 1.054178,
+    "pct": 105.4178,
+    "path": "data/N2025_16.json"
+  },
+  {
+    "series": "N2025_17",
+    "date": "2025-04-23",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_17.json"
+  },
+  {
+    "series": "N2025_18",
+    "date": "2025-04-28",
+    "price": 1.054014,
+    "pct": 105.4014,
+    "path": "data/N2025_18.json"
+  },
+  {
+    "series": "N2025_19",
+    "date": "2025-05-07",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_19.json"
+  },
+  {
+    "series": "N2025_20",
+    "date": "2025-05-15",
+    "price": 1.054507,
+    "pct": 105.4507,
+    "path": "data/N2025_20.json"
+  },
+  {
+    "series": "N2025_21",
+    "date": "2025-05-21",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_21.json"
+  },
+  {
+    "series": "N2025_22",
+    "date": "2025-05-28",
+    "price": 1.054178,
+    "pct": 105.4178,
+    "path": "data/N2025_22.json"
+  },
+  {
+    "series": "N2025_23",
+    "date": "2025-06-04",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_23.json"
+  },
+  {
+    "series": "N2025_24",
+    "date": "2025-06-11",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_24.json"
+  },
+  {
+    "series": "N2025_25",
+    "date": "2025-06-18",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_25.json"
+  },
+  {
+    "series": "N2025_26",
+    "date": "2025-06-25",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_26.json"
+  },
+  {
+    "series": "N2025_27",
+    "date": "2025-07-02",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_27.json"
+  },
+  {
+    "series": "N2025_28",
+    "date": "2025-07-09",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_28.json"
+  },
+  {
+    "series": "N2025_29",
+    "date": "2025-07-16",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_29.json"
+  },
+  {
+    "series": "N2025_30",
+    "date": "2025-07-23",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_30.json"
+  },
+  {
+    "series": "N2025_31",
+    "date": "2025-07-30",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_31.json"
+  },
+  {
+    "series": "N2025_32",
+    "date": "2025-08-06",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_32.json"
+  },
+  {
+    "series": "N2025_33",
+    "date": "2025-08-13",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_33.json"
+  },
+  {
+    "series": "N2025_34",
+    "date": "2025-08-19",
+    "price": 1.054178,
+    "pct": 105.4178,
+    "path": "data/N2025_34.json"
+  },
+  {
+    "series": "N2025_35",
+    "date": "2025-08-27",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_35.json"
+  },
+  {
+    "series": "N2025_36",
+    "date": "2025-09-03",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_36.json"
+  },
+  {
+    "series": "N2025_37",
+    "date": "2025-09-10",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_37.json"
+  },
+  {
+    "series": "N2025_38",
+    "date": "2025-09-17",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_38.json"
+  },
+  {
+    "series": "N2025_39",
+    "date": "2025-09-24",
+    "price": 1.054342,
+    "pct": 105.4342,
+    "path": "data/N2025_39.json"
+  },
+  {
+    "series": "N2025_40",
+    "date": "2025-10-01",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2025_40.json"
+  },
+  {
+    "series": "N2025_41",
+    "date": "2025-10-08",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2025_41.json"
+  },
+  {
+    "series": "N2025_42",
+    "date": "2025-10-15",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2025_42.json"
+  },
+  {
+    "series": "N2025_43",
+    "date": "2025-10-18",
+    "price": 1.048685,
+    "pct": 104.8685,
+    "path": "data/N2025_43.json"
+  },
+  {
+    "series": "N2025_44",
+    "date": "2025-10-29",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2025_44.json"
+  },
+  {
+    "series": "N2025_45",
+    "date": "2025-11-05",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2025_45.json"
+  },
+  {
+    "series": "N2025_46",
+    "date": "2025-11-12",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2025_46.json"
+  },
+  {
+    "series": "N2025_47",
+    "date": "2025-11-19",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2025_47.json"
+  },
+  {
+    "series": "N2025_48",
+    "date": "2025-11-25",
+    "price": 1.049178,
+    "pct": 104.9178,
+    "path": "data/N2025_48.json"
+  },
+  {
+    "series": "N2025_49",
+    "date": "2025-12-03",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2025_49.json"
+  },
+  {
+    "series": "N2025_50",
+    "date": "2025-12-11",
+    "price": 1.049507,
+    "pct": 104.9507,
+    "path": "data/N2025_50.json"
+  },
+  {
+    "series": "N2025_51",
+    "date": "2025-12-17",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2025_51.json"
+  },
+  {
+    "series": "N2025_52",
+    "date": "2025-12-19",
+    "price": 1.048521,
+    "pct": 104.8521,
+    "path": "data/N2025_52.json"
+  },
+  {
+    "series": "N2026_01",
+    "date": "2025-12-29",
+    "price": 1.049014,
+    "pct": 104.9014,
+    "path": "data/N2026_01.json"
+  },
+  {
+    "series": "N2026_02",
+    "date": "2026-01-08",
+    "price": 1.049507,
+    "pct": 104.9507,
+    "path": "data/N2026_02.json"
+  },
+  {
+    "series": "N2026_03",
+    "date": "2026-01-14",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_03.json"
+  },
+  {
+    "series": "N2026_04",
+    "date": "2026-01-21",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_04.json"
+  },
+  {
+    "series": "N2026_05",
+    "date": "2026-01-28",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_05.json"
+  },
+  {
+    "series": "N2026_06",
+    "date": "2026-02-04",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_06.json"
+  },
+  {
+    "series": "N2026_07",
+    "date": "2026-02-06",
+    "price": 1.048521,
+    "pct": 104.8521,
+    "path": "data/N2026_07.json"
+  },
+  {
+    "series": "N2026_08",
+    "date": "2026-02-18",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_08.json"
+  },
+  {
+    "series": "N2026_09",
+    "date": "2026-02-25",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_09.json"
+  },
+  {
+    "series": "N2026_10",
+    "date": "2026-03-04",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_10.json"
+  },
+  {
+    "series": "N2026_11",
+    "date": "2026-03-11",
+    "price": 1.049178,
+    "pct": 104.9178,
+    "path": "data/N2026_11.json"
+  },
+  {
+    "series": "N2026_12",
+    "date": "2026-03-18",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_12.json"
+  },
+  {
+    "series": "N2026_13",
+    "date": "2026-03-25",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_13.json"
+  },
+  {
+    "series": "N2026_14",
+    "date": "2026-03-31",
+    "price": 1.049014,
+    "pct": 104.9014,
+    "path": "data/N2026_14.json"
+  },
+  {
+    "series": "N2026_15",
+    "date": "2026-04-08",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_15.json"
+  },
+  {
+    "series": "N2026_16",
+    "date": "2026-04-15",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_16.json"
+  },
+  {
+    "series": "N2026_17",
+    "date": "2026-04-22",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_17.json"
+  },
+  {
+    "series": "N2026_18",
+    "date": "2026-04-28",
+    "price": 1.049178,
+    "pct": 104.9178,
+    "path": "data/N2026_18.json"
+  },
+  {
+    "series": "N2026_19",
+    "date": "2026-05-06",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_19.json"
+  },
+  {
+    "series": "N2026_20",
+    "date": "2026-05-13",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_20.json"
+  },
+  {
+    "series": "N2026_21",
+    "date": "2026-05-20",
+    "price": 1.049178,
+    "pct": 104.9178,
+    "path": "data/N2026_21.json"
+  },
+  {
+    "series": "N2026_22",
+    "date": "2026-05-27",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_22.json"
+  },
+  {
+    "series": "N2026_23",
+    "date": "2026-06-03",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_23.json"
+  },
+  {
+    "series": "N2026_24",
+    "date": "2026-06-10",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_24.json"
+  },
+  {
+    "series": "N2026_25",
+    "date": "2026-06-17",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_25.json"
+  },
+  {
+    "series": "N2026_26",
+    "date": "2026-06-24",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_26.json"
+  },
+  {
+    "series": "N2026_27",
+    "date": "2026-07-01",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_27.json"
+  },
+  {
+    "series": "N2026_28",
+    "date": "2026-07-08",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_28.json"
+  },
+  {
+    "series": "N2026_29",
+    "date": "2026-07-15",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_29.json"
+  },
+  {
+    "series": "N2026_30",
+    "date": "2026-07-22",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_30.json"
+  },
+  {
+    "series": "N2026_31",
+    "date": "2026-07-29",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_31.json"
+  },
+  {
+    "series": "N2026_32",
+    "date": "2026-08-06",
+    "price": 1.049507,
+    "pct": 104.9507,
+    "path": "data/N2026_32.json"
+  },
+  {
+    "series": "N2026_33",
+    "date": "2026-08-12",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_33.json"
+  },
+  {
+    "series": "N2026_34",
+    "date": "2026-08-17",
+    "price": 1.049014,
+    "pct": 104.9014,
+    "path": "data/N2026_34.json"
+  },
+  {
+    "series": "N2026_35",
+    "date": "2026-08-26",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_35.json"
+  },
+  {
+    "series": "N2026_36",
+    "date": "2026-09-02",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_36.json"
+  },
+  {
+    "series": "N2026_37",
+    "date": "2026-09-09",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_37.json"
+  },
+  {
+    "series": "N2026_38",
+    "date": "2026-09-16",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_38.json"
+  },
+  {
+    "series": "N2026_39",
+    "date": "2026-09-23",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_39.json"
+  },
+  {
+    "series": "N2026_40",
+    "date": "2026-09-30",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_40.json"
+  },
+  {
+    "series": "N2026_41",
+    "date": "2026-10-07",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_41.json"
+  },
+  {
+    "series": "N2026_42",
+    "date": "2026-10-14",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_42.json"
+  },
+  {
+    "series": "N2026_43",
+    "date": "2026-10-20",
+    "price": 1.049178,
+    "pct": 104.9178,
+    "path": "data/N2026_43.json"
+  },
+  {
+    "series": "N2026_44",
+    "date": "2026-10-28",
+    "price": 1.049178,
+    "pct": 104.9178,
+    "path": "data/N2026_44.json"
+  },
+  {
+    "series": "N2026_45",
+    "date": "2026-11-04",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_45.json"
+  },
+  {
+    "series": "N2026_46",
+    "date": "2026-11-11",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_46.json"
+  },
+  {
+    "series": "N2026_47",
+    "date": "2026-11-18",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_47.json"
+  },
+  {
+    "series": "N2026_48",
+    "date": "2026-11-25",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_48.json"
+  },
+  {
+    "series": "N2026_49",
+    "date": "2026-12-02",
+    "price": 1.049342,
+    "pct": 104.9342,
+    "path": "data/N2026_49.json"
   },
   {
     "series": "N2026_50",
