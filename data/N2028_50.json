@@ -3664,5 +3664,12 @@
     "pct": 99.0,
     "net_pct": 99.0,
     "accrued_pct": 0.0
+  },
+  {
+    "date": "2026-12-11",
+    "price": 0.99,
+    "pct": 99.0,
+    "net_pct": 99.0,
+    "accrued_pct": 0.0
   }
 ]
