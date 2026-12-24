@@ -1500,5 +1500,12 @@
     "pct": 101.7,
     "net_pct": 99.0,
     "accrued_pct": 2.7
+  },
+  {
+    "date": "2026-12-24",
+    "price": 1.017,
+    "pct": 101.7,
+    "net_pct": 99.0,
+    "accrued_pct": 2.7
   }
 ]
