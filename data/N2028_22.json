@@ -4492,5 +4492,12 @@
     "pct": 102.3,
     "net_pct": 99.0,
     "accrued_pct": 3.3
+  },
+  {
+    "date": "2027-01-01",
+    "price": 1.023,
+    "pct": 102.3,
+    "net_pct": 99.0,
+    "accrued_pct": 3.3
   }
 ]
